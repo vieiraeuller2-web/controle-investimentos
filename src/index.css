@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply border-slate-200; }
+  html { @apply bg-slate-100; }
+  html.dark { @apply bg-[#080e1a]; }
+  body { @apply m-0 min-w-[320px] bg-slate-100 font-sans antialiased dark:bg-[#080e1a]; }
+  button, input, select { font: inherit; }
+  ::selection { @apply bg-cyan-400/40 text-slate-950; }
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { @apply rounded-full bg-slate-300 dark:bg-slate-700; }
+}
